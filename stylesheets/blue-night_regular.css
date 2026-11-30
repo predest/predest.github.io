@@ -3,33 +3,3 @@
 #logo {
   background-image: url("daysgonelogo.png") !important;
 }
-
-#messageform ul.bbbutt {
-  display: flex !important;
-  flex-direction: row !important;
-  flex-wrap: wrap !important;
-  align-items: center !important;
-  gap: 0.35rem !important;
-  margin: 0.5rem 0 0 !important;
-  padding: 0 !important;
-  list-style: none !important;
-}
-
-#messageform ul.bbbutt > li {
-  display: list-item !important;
-  flex: 0 0 auto !important;
-  float: none !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  width: auto !important;
-  height: auto !important;
-  visibility: visible !important;
-  opacity: 1 !important;
-}
-
-#messageform ul.bbbutt > li > a {
-  float: none !important;
-  display: inline-block !important;
-  visibility: visible !important;
-  opacity: 1 !important;
-}
